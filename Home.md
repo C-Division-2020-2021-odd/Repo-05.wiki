@@ -1,7 +1,11 @@
-# Need Statement: Automatic toy launching  machine.
+# **Need Statement: Automatic toy launching  machine.**
 
 This machine is capable of launching a toy in a given direction by the user. This concept of the machine can be currently seen in many of SAMs(Surface to air missile) and also in air to surface missile. This principle or this individual machine can be also observed in the application of day to day toys such as ball launching machine used for training of dogs and also in self practice in games like cricket , football etc., where a ball launched is saved by a goalkeeper or tennis ball hit by a  batsman.
 Our project mainly focuses on launching a paper plane in required direction at given speed and at some altitude.
+
+## Problem Definition 1.0:
+Design a automatic launching toy which can launch hand made paper and card board planes.
+
 
 ## Details of our project is as follows :
 
@@ -39,6 +43,10 @@ Our project mainly focuses on launching a paper plane in required direction at g
 |3	|Should the machine be semi-automatic	Yes machine the is semiautomatic|
 |4	|What should be the maximum size of the plane the machine can launch	A4 size|
 |5	|How long the machine works on single charge	45-mins|
+
+## **Problem Definition 1.1:**
+Design a automatic paper and card board launching toy which is portable, semi-automatic. Which can launch paper planes of size A4. It works for 45 minutes straight.
+
  ## **1.4 Identify constraints:**
 
 |Sl no.| Constraints |
@@ -48,6 +56,9 @@ Our project mainly focuses on launching a paper plane in required direction at g
  |3	 |How many planes the machine can launch at once 	1 |
  |4	 |Weight of the machine	Maximum 3 kgs |
  |5	 |How long the machine takes to charge	The machine charges for 1 hour |
+
+Problem Definition 1.2:
+
 
 ## **1.5 Establish Functions :**
 
