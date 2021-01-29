@@ -43,7 +43,6 @@ Our project mainly focuses on launching a paper plane in required direction at g
 
 |Sl no.| Constraints |
 |------|-------------|
- 
  |1	 |What is the maximum budget of the machine	4000 |
  |2	 |What should be the size of the machine	2*2*2 cubic feet |
  |3	 |How many planes the machine can launch at once 	1 |
