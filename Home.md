@@ -5,7 +5,7 @@ Our project mainly focuses on launching a paper plane in required direction at g
 
 ## Details of our project is as follows :
 
-**## 1.1 Questions and answer.**
+ **1.1 Questions and answer.**
 
 |Questions such as| Answer | Objective/Function/Constarint|
 |-----------------|--------|------------------------------|
@@ -30,7 +30,7 @@ Our project mainly focuses on launching a paper plane in required direction at g
 ![](https://i.ytimg.com/vi/RUQhoYEHpkg/maxresdefault.jpg)
 ![](https://images.coplusk.net/project_images/199401/image/114633_2F2016-07-04-103103-122.jpg)
 
-**## 1.3 Identify client's objective:**
+## ** 1.3 Identify client's objective:**
 
 |Sl no.|Objectives |
 |------|-----------|
@@ -39,7 +39,7 @@ Our project mainly focuses on launching a paper plane in required direction at g
 |3	|Should the machine be semi-automatic	Yes machine the is semiautomatic|
 |4	|What should be the maximum size of the plane the machine can launch	A4 size|
 |5	|How long the machine works on single charge	45-mins|
-**## 1.4 Identify constraints:**
+ ## **1.4 Identify constraints:**
 
 |Sl no.| Constraints |
 |-----|--------------|
