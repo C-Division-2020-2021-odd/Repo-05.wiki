@@ -24,3 +24,9 @@ Our project mainly focuses on launching a paper plane in required direction at g
 |15|	How long the machine works on single charge	45-mins|	O |
 |16|	Stability of the planes on the machine	The planes kept on the machine should be stable	|F |
 
+
+![Prototype 1](1.	https://i.ytimg.com/vi/xwwL_FTsvJg/maxresdefault.jpg)
+![Prototype 2](2.	https://i.ytimg.com/vi/RUQhoYEHpkg/maxresdefault.jpg)
+![Prototype 3](3.	https://i.ytimg.com/vi/xwwL_FTsvJg/maxresdefault.jpg)
+
+
