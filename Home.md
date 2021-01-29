@@ -7,7 +7,7 @@ Our project mainly focuses on launching a paper plane in required direction at g
 
 |Questions such as| Answer | Objective/Function/Constarint|
 |-----------------|--------|------------------------------|
-|1|	What task the machine can do	The machine can launch the paper planes|	Objective |
+|1|	What task the machine can do	The machine can launch the paper planes|	O|
 |2|	Should the machine be portable	Yes the machine is portable	|O|
 |3|	Should the machine be semi-automatic	Yes machine the is semiautomatic|	O|
 |4|	What should be the maximum size of the plane the machine can launch	A4 size|	O|
