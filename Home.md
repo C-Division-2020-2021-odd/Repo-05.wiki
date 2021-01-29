@@ -24,9 +24,13 @@ Our project mainly focuses on launching a paper plane in required direction at g
 |15|	How long the machine works on single charge	45-mins|	O |
 |16|	Stability of the planes on the machine	The planes kept on the machine should be stable	|F |
 
+![Prototype ](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.cutoutandkeep.net%2Fprojects%2Fpaper-plane-launcher&psig=AOvVaw09oev7SO5SbiYlNHQq3TVd&ust=1612000762247000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCKjI743xwO4CFQAAAAAdAAAAABAD)
+![Prototype 2](https://www.google.com/url?sa=i&url=https%3A%2F%2Fm.youtube.com%2Fwatch%3Fv%3DRUQhoYEHpkg&psig=AOvVaw09oev7SO5SbiYlNHQq3TVd&ust=1612000762247000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCKjI743xwO4CFQAAAAAdAAAAABAJ)
+![Prototype 3](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.instructables.com%2FLETS-MAKE-a-PAPER-PLANE-LAUNCHER%2F&psig=AOvVaw09oev7SO5SbiYlNHQq3TVd&ust=1612000762247000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCKjI743xwO4CFQAAAAAdAAAAABAO)
 
-![Prototype 1](1.	https://i.ytimg.com/vi/xwwL_FTsvJg/maxresdefault.jpg)
-![Prototype 2](2.	https://i.ytimg.com/vi/RUQhoYEHpkg/maxresdefault.jpg)
+|Sl no.|Objectives |
+|------|-----------|
 
+ 
 
 
