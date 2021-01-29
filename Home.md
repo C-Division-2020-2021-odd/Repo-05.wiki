@@ -27,6 +27,6 @@ Our project mainly focuses on launching a paper plane in required direction at g
 
 ![Prototype 1](1.	https://i.ytimg.com/vi/xwwL_FTsvJg/maxresdefault.jpg)
 ![Prototype 2](2.	https://i.ytimg.com/vi/RUQhoYEHpkg/maxresdefault.jpg)
-![Prototype 3](3.	https://i.ytimg.com/vi/xwwL_FTsvJg/maxresdefault.jpg)
+
 
 
