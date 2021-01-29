@@ -57,7 +57,9 @@ Design a automatic paper and card board launching toy which is portable, semi-au
  |4	 |Weight of the machine	Maximum 3 kgs |
  |5	 |How long the machine takes to charge	The machine charges for 1 hour |
 
-Problem Definition 1.2:
+## **Problem Definition 1.2:**
+Design a automatic paper and card board launching toy which is portable, semi-automatic. Which can launch paper planes of size A4. It works for 45 minutes straight. The machine must be made/designed within a range of Rs.4000 and size of the machine must be 2*2*2 cubic feet and must launch one plane at a time. The weight of the toy must not exceed 3kg. since it will become heavier to carry and handle.The machine must be charged within one hour for atleast 45mins of usage.  
+
 
 
 ## **1.5 Establish Functions :**
@@ -69,8 +71,11 @@ Problem Definition 1.2:
 |3	|Should the machine detect the distorted planes	Yes it should not launch|
 |4	|Should the machine launch the used planes	Yes planes can be reused |
 |5	|Is the machine user friendly	Yes the machine is user friendly|
-|6	|Should the machine notify when planes get empty	Yes the machine should notify ||
-|7	|Stability of the planes on the machine	The planes kept on the machine should be stable|
+|6	|Stability of the planes on the machine	The planes kept on the machine should be stable|
+
+## **Problem Definition 1.3:**
+Design a automatic paper and card board launching toy which is portable, semi-automatic. Which can launch paper planes of size A4. It works for 45 minutes straight. The machine must be made/designed within a range of Rs.4000 and size of the machine must be 2*2*2 cubic feet and must launch one plane at a time. The weight of the toy must not exceed 3kg. since it will become heavier to carry and handle.The machine must be charged within one hour for at least 45mins of usage.The machine must notify the user when planes in the machine gets empty, the machine must also notify when the plane launches it must detect the distorted planes and must not launch them .
+
 
 
 
