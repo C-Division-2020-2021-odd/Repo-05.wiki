@@ -30,7 +30,7 @@ Our project mainly focuses on launching a paper plane in required direction at g
 ![](https://i.ytimg.com/vi/RUQhoYEHpkg/maxresdefault.jpg)
 ![](https://images.coplusk.net/project_images/199401/image/114633_2F2016-07-04-103103-122.jpg)
 
-## ** 1.3 Identify client's objective:**
+ ## **1.3 Identify client's objective:**
 
 |Sl no.|Objectives |
 |------|-----------|
