@@ -30,7 +30,30 @@ Our project mainly focuses on launching a paper plane in required direction at g
 
 |Sl no.|Objectives |
 |------|-----------|
+|1	|What task the machine can do	The machine can launch the paper planes|
+|2	|Should the machine be portable	Yes the machine is portable|
+|3	|Should the machine be semi-automatic	Yes machine the is semiautomatic|
+|4	|What should be the maximum size of the plane the machine can launch	A4 size|
+|5	|How long the machine works on single charge	45-mins|
 
+|Sl no.| Constraints |
+|-----|-------------|
  
+ |1	 |What is the maximum budget of the machine	4000 |
+ |2	 |What should be the size of the machine	2*2*2 cubic feet |
+ |3	 |How many planes the machine can launch at once 	1 |
+ |4	 |Weight of the machine	Maximum 3 kgs |
+ |5	 |How long the machine takes to charge	The machine charges for 1 hour |
+
+|Sl no.|Functions |
+|------|----------|
+|1	|Should the machine notify when planes get empty	Yes the machine should notify |
+|2      |Should the machine notify when machine is launched	Yes the machine should notify when the plane is launched|
+|3	|Should the machine detect the distorted planes	Yes it should not launch|
+|4	|Should the machine launch the used planes	Yes planes can be reused |
+|5	|Is the machine user friendly	Yes the machine is user friendly|
+|6	|Should the machine notify when planes get empty	Yes the machine should notify ||
+|7	|Stability of the planes on the machine	The planes kept on the machine should be stable|
+
 
 
