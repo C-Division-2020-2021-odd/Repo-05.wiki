@@ -11,8 +11,8 @@ Design a automatic launching toy which can launch hand made paper and card board
 
  **1.1 Questions and answer.**
 
-|Questions such as| Answer | Objective/Function/Constraint|
-|-----------------|--------|------------------------------|
+|Sl no|Questions such as | Objective/Function/Constraint|
+|-----|------------------|------------------------------|
 |1|	What task the machine can do	The machine can launch the paper planes| Objective	|
 |2|	Should the machine be portable	Yes the machine is portable	| Objective|
 |3|	Should the machine be semi-automatic	Yes machine the is semiautomatic|	 Objective|
