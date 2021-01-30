@@ -42,8 +42,8 @@ Design a automatic paper and card board launching toy which is portable, semi-au
 
  ## **1.4 Identify constraints:**
 
-|Sl no.| Constraints |Answers|
-|------|-------------|-------|
+|Sl no.| Constraints |Requirements|
+|------|-------------|------------|
 |1	 |What is the maximum budget of the machine|	4000 |
 |2	 |What should be the size of the machine|	1.5x1.5x1.5 cubic feet |
 |3	 |How many planes the machine can launch at once |	1 |
