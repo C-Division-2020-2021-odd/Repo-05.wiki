@@ -43,10 +43,10 @@ Design a automatic paper and card board launching toy which is portable, semi-au
 
 |Sl no.| Constraints |Answers|
 |------|-------------|-------|
- |1	 |What is the maximum budget of the machine|	4000 |
- |2	 |What should be the size of the machine|	1.5x1.5x1.5 cubic feet |
- |3	 |How many planes the machine can launch at once |	1 |
- |4	 |Weight of the machine	Maximum |3 kgs |
+|1	 |What is the maximum budget of the machine|	4000 |
+|2	 |What should be the size of the machine|	1.5x1.5x1.5 cubic feet |
+|3	 |How many planes the machine can launch at once |	1 |
+|4	 |Weight of the machine	Maximum |3 kgs |
  
 ## **Problem Definition 1.2:**
 Design a automatic paper and card board launching toy which is portable, semi-automatic. Which can launch paper planes of size A4. It works for 45 minutes straight. The machine must be made/designed within a range of Rs.4000 and size of the machine must be 2*2*2 cubic feet and must launch one plane at a time. The weight of the toy must not exceed 3kg. since it will become heavier to carry and handle.The machine must be charged within one hour for atleast 45mins of usage.  
