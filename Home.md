@@ -13,22 +13,19 @@ Design a automatic launching toy which can launch hand made paper and card board
 
 |Sl no|Questions such as | Objective/Function/Constraint|
 |-----|------------------|------------------------------|
-|1|	What task the machine can do	The machine can launch the paper planes| Objective	|
-|2|	Should the machine be portable	Yes the machine is portable	| Objective|
-|3|	Should the machine be semi-automatic	Yes machine the is semiautomatic|	 Objective|
-|4|	What should be the maximum size of the plane the machine can launch	A4 size| Objective	|
-|5|	What is the maximum budget of the machine	4000	|Constraint| 
-|6|	What should be the size of the machine	2*2*2 cubic feet	|Constraint|
-|7|	How many planes the machine can launch at once 	1	|Constraint|
-|8|	Weight of the machine	Maximum 3 kgs	|Constraint|
-|9|	Should the machine notify when planes get empty	Yes the machine should notify 	|Function|
-|10|	Should the machine notify when machine is launched	Yes the machine should notify when the plane is launched	|Function |
-|11|	Should the machine detect the distorted planes	Yes it should not launch	|Function|
-|12|	Should the machine launch the used planes	Yes planes can be reused 	|Function|
-|13|	Is the machine user friendly	Yes the machine is user friendly	|Function|
-|14|	How long the machine takes to charge	The machine charges for 1 hour	|Constraint|
-|15|	How long the machine works on single charge	45-mins|	Objective|
-|16|	Stability of the planes on the machine	The planes kept on the machine should be stable	|Function |
+|1|	What task the machine can do	|The machine can launch the paper planes| Objective	|
+|2|	Should the machine be portable|	Yes the machine is portable	| Objective|
+|3|	Should the machine be semi-automatic	|Yes machine the is semiautomatic|	 Objective|
+|4|	What should be the maximum size of the  |the machine can launch	A4 size| Objective	|
+|5|	What is the maximum budget of the machine|	4000	|Constraint| 
+|6|	What should be the size of the machine|	1.5x1.5x1.5 cubic feet	|Constraint|
+|7|	How many planes the machine can launch at once| 	1	|Constraint|
+|8|	Weight of the machine	|Maximum 3 kgs	|Constraint|
+|9|	Should the machine notify when planes get empty|	Yes the machine should notify 	|Function|
+|10|	Should the machine notify when machine is launched|	Yes the machine should notify when the plane is launched	|Function |
+|11|	Should the machine launch the used planes	|Yes planes can be reused 	|Function|
+|12|	Is the machine user friendly|	Yes the machine is user friendly	|Function|
+|13|	Stability of the planes on the machine	|The planes kept on the machine should be stable	|Function |
 
 
 ![](https://i.ytimg.com/vi/RUQhoYEHpkg/maxresdefault.jpg)
