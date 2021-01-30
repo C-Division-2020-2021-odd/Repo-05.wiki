@@ -56,8 +56,8 @@ Design a automatic paper and card board launching toy which is portable, semi-au
 
 ## **1.5 Establish Functions :**
 
-|Sl no.|Functions |Answers|
-|------|----------|-------|
+|Sl no.|Functions |
+|------|----------|
 |1      |Machine will notify when a plane is launched.|
 |2	|User-machine interface is easy.|
 |3	|Machine will stand still and stable on ground when a plane is being launched.|
