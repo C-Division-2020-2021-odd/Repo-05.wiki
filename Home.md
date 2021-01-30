@@ -57,7 +57,6 @@ Design a automatic paper and card board launching toy which is portable, semi-au
 
 |Sl no.|Functions |Answers|
 |------|----------|-------|
-
 |1      |Should the machine notify when the plane  is launched	|Yes the machine should notify when the plane is launched|
 |2	|Can we launch used planes |	Yes planes can be reused |
 |3	|Is  machine user friendly|	Yes the machine is user friendly|
