@@ -36,3 +36,13 @@ We have seen kids making aero planes made of paper and play with them taking thi
 
 ![](https://github.com/C-Division-2020-2021-odd/Repo-05/blob/main/plane.jpg?raw=true)
  
+
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
+### SOURCES:
+[INFO 1](https://fas.org/man/dod-101/navy/docs/fun/part17.htm#:~:text=control%2C%20and%20launching.-,The%20three%20basic%20types%20of,gravity%2C%20impulse%2C%20and%20reaction.)
+
+
+
+
