@@ -65,7 +65,7 @@ Taking some important facts and client's requirements into consideration , total
 
 
 ## **Problem Definition 1.3:**
-Design a automatic paper and card board launching toy which is portable, semi-automatic. Which can launch paper planes of size A4. It works for 45 minutes straight. The machine must be made/designed within a range of Rs.4000 and size of the machine must be 2*2*2 cubic feet and must launch one plane at a time. The weight of the toy must not exceed 3kg. since it will become heavier to carry and handle.The machine must be charged within one hour for at least 45mins of usage.The machine must notify the user when planes in the machine gets empty, the machine must also notify when the plane launches it must detect the distorted planes and must not launch them .
+User-machine interface is kept simple and easy so that even a small kid can use this machine. Machine notifies the user on every launch of plane. It is stable on the ground and balances all backward forces and tries to stay still on a given place and has the ability to instigate the plane to a given direction(set manually) and to a minimum distance possible. 
 
 
 
