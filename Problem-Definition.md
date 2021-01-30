@@ -49,7 +49,7 @@ Design a automatic launching toy which can launch hand made paper and card board
 |4	 |Maximum weight of the machine	|3 kgs |
  
 ## **Problem Definition 1.2:**
-Taking some important facts and client's requirements into consideration , total build cost of machine is set upto Rs.4000. To achieve good portability dimensions of the machine is 1.5cubic feet with maximum weight of 3Kgs. The machine is capable of launching one plane at a time.  
+Taking some important facts and client's requirements into consideration , total build cost of machine is set upto Rs.4000. To achieve good portability dimensions of the machine is kept 1.5cubic feet with maximum weight of 3Kgs. It is capable of launching one plane at a time.  
 
 
 
