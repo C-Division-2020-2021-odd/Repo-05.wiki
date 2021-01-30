@@ -28,11 +28,12 @@ Design a automatic launching toy which can launch hand made paper and card board
 
  ## **1.3 Identify client's objective:**
 
-|Sl no.|Objectives |Answers|
-|------|-----------|-------|
-|1	|What task the machine can do	|The machine can launch the paper planes|
-|2	|Should the machine be portable	|Yes the machine is portable|
-|3	|Should the machine be semi-automatic|	Yes machine the is semiautomatic|
+|Sl no.|Objectives |
+|------|-----------|
+|1	|Machine should launch paper planes.|
+|2	|Machine should be portable|
+|3	|Machine is devised to be semi-automatic |
+|4      |Machine should not malfunction on over usage.|  
 
 
 
