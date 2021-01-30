@@ -44,7 +44,7 @@ Design a automatic launching toy which can launch hand made paper and card board
 |6|Machine should be safe to use|
 
 ## **Problem Definition 1.1:**
-_ The main objective of the machine is to launch  the paper plane, followed by machine should be portable, should not malfunction on over usage, producing least noise and must be safe to use, this machine needs human intervention since it is devised to be semi-automatic._
+_The main objective of the machine is to launch  the paper plane, followed by machine should be portable, should not malfunction on over usage, producing least noise and must be safe to use, this machine needs human intervention since it is devised to be semi-automatic._
  ## **1.4 Identify constraints:**
 
 |Sl no.| Constraints |--|
@@ -55,7 +55,7 @@ _ The main objective of the machine is to launch  the paper plane, followed by m
 |4	 |Maximum weight of the machine	|3 kgs |
  
 ## **Problem Definition 1.2:**
-_Taking some important facts and client's requirements into consideration , total build cost of machine is set upto Rs.4000. To achieve good portability dimensions of the machine is kept 1.5cubic feet with maximum weight of 3Kgs. It is capable of launching one plane at a time.  _
+_Taking some important facts and client's requirements into consideration , total build cost of machine is set upto Rs.4000. To achieve good portability dimensions of the machine is kept 1.5cubic feet with maximum weight of 3Kgs. It is capable of launching one plane at a time._
 
 
 
@@ -71,7 +71,7 @@ _Taking some important facts and client's requirements into consideration , tota
 
 
 ## **Problem Definition 1.3:**
-_User-machine interface is kept simple and easy so that even a small kid can use this machine. Machine notifies the user on every launch of plane. It is stable on the ground and balances all backward forces and tries to stay still on a given place and has the ability to instigate the plane to a given direction(set manually) and to a minimum distance possible. _
+_User-machine interface is kept simple and easy so that even a small kid can use this machine. Machine notifies the user on every launch of plane. It is stable on the ground and balances all backward forces and tries to stay still on a given place and has the ability to instigate the plane to a given direction(set manually) and to a minimum distance possible._
 
 
 
