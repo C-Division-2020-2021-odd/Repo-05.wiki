@@ -27,3 +27,11 @@ Reaction launchers provide static support for the weapon and initial flight orie
 
    
 ![Canister launcher](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBi-bKsdGHjxXcORvOvMTCxj8WkGD-5-f1Yw&usqp=CAU)
+
+
+# Automatic paper lane launching machine :
+
+  Taking some basics into consideration from the above information we now  move on for defining what a papar plane launching machine is.
+We have seen kids making aero planes made of paper and play with them taking this concept into consideration we thought of making a machine that can launch the paper planes that are readily available.
+
+ 
