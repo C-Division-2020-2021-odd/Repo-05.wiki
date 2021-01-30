@@ -15,20 +15,15 @@ Launcher is machine designed to instigate a specified object in pre decided medi
 
 
       2)Ejector Launchers.
+![PNEUMATIC EJECT MISSILE LAUNCHERS](https://www.l3harris.com/sites/default/files/styles/625_x_570/public/2020-09/sas-ma-product-pneumatic-eject-missile-launcher-hero-1250x1140.jpg?itok=QoW5mcFJ)
 
 
 
 
   
-  **REACTION LAUNCHERS**
+  **REACTION LAUNCHERS**:This third general type of launcher is one in which the force separating the weapon from the launcher is contained within the weapon. These weapons are normally rockets or missiles. The propulsion system of the missile itself may be used to provide the necessary force. Thus, most self-propelled weapons, if not launched by ejection, are put into flight by reaction launchers.
 
-    1) Rail Launchers.
-    2)Zero-length Launcher.
-    3) Platform Launcher.
-    4) Canister Launchers.
+Reaction launchers provide static support for the weapon and initial flight orientation. They are characteristically small and light since they are not required to sustain large moments of force upon weapon launch. Reaction-propelled weapons often depend upon wings or fins to provide lift, and must use rocket thrust to overcome gravity temporarily and to propel the weapon to desired flight speed. If, during the development of thrust, a weapon is free to move along the launcher, it might not have sufficient thrust or lift to overcome gravity at the time it leaves the launcher. Thus, the missile could fall to the deck of a launching ship or become completely disoriented before sufficient thrust or lift had been developed to sustain its flight. To prevent this from happening, the weapon is restrained on the launcher until sufficient thrust is generated. The restraining device may be simply a pin that is sheared when the weapon develops the required thrust, or it may be a more complicated, reusable device that releases the weapon when the required thrust is exerted.
 
-
-
-
-
-
+   
+![Canister launcher](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBi-bKsdGHjxXcORvOvMTCxj8WkGD-5-f1Yw&usqp=CAU)
