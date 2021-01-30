@@ -34,8 +34,8 @@ Design a automatic launching toy which can launch hand made paper and card board
 |2	|Machine should be portable|
 |3	|Machine is devised to be semi-automatic |
 |4      |Machine should not malfunction on over usage.|  
-
-
+|5| Machine should produce less noise.|
+|6|Machine should be safe to use|
 
 ## **Problem Definition 1.1:**
 Design a automatic paper and card board launching toy which is portable, semi-automatic. Which can launch paper planes of size A4. It works for 45 minutes straight.
@@ -58,9 +58,11 @@ Design a automatic paper and card board launching toy which is portable, semi-au
 
 |Sl no.|Functions |Answers|
 |------|----------|-------|
-|1      |Should the machine notify when the plane  is launched	|Yes the machine should notify when the plane is launched|
-|2	|Can we launch used planes |	Yes planes can be reused |
-|3	|Is  machine user friendly|	Yes the machine is user friendly|
+|1      |Machine will notify when a plane is launched.|
+|2	|User-machine interface is easy.|
+|3	|Machine will stand still and stable on ground when a plane is being launched.|
+|4|  Machine should launch the plane at given altitude, direction and plane must cover decent distance.|
+
 
 
 ## **Problem Definition 1.3:**
