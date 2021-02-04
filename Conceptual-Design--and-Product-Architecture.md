@@ -1,4 +1,5 @@
-# **2.1 Establish Functions** 
+## **2.1 Establish Functions**
+
 |Sl No.|Functions|
 |------|---------|
 |1|Hold the plane|
@@ -11,5 +12,17 @@
 |8|Repeat the cycle|
 
 
-# **2.2 Function Tree**
+## **2.2 Function Tree**
+
+![](https://github.com/C-Division-2020-2021-odd/Repo-05/blob/main/FLOWCHART%201.0.png?raw=true)
+
+## **2.3 Functional clustering**
+
+![](https://github.com/C-Division-2020-2021-odd/Repo-05/blob/main/FLOWCHRT%202.0.png?raw=true)
+
+## **2.4 Subsystem Identified:**
+1. Launching Unit.
+1. Storing unit.
+
+
 
