@@ -18,11 +18,29 @@
 
 ## **2.3 Functional clustering**
 
-![](https://github.com/C-Division-2020-2021-odd/Repo-05/blob/main/FLOWCHRT%202.0.png?raw=true)
+![](https://github.com/C-Division-2020-2021-odd/Repo-05/blob/main/Functional%20clustering.png?raw=true)
 
 ## **2.4 Subsystem Identified:**
 1. Launching Unit.
 1. Storing unit.
 
+## **2.5 Establishing Means-Morphological chart**
 
 
+
+
+## **2.6 Concept Generation**
+
+### **2.6.1 Concept one:**
+
+![](https://github.com/C-Division-2020-2021-odd/Repo-05/blob/main/1.0.jpeg?raw=true)
+
+## **2.6.2 Concept two**
+![](https://github.com/C-Division-2020-2021-odd/Repo-05/blob/main/2.0.jpeg?raw=true)
+
+
+## **2.6.3 Concept Three**
+![](https://github.com/C-Division-2020-2021-odd/Repo-05/blob/main/3.0.jpeg?raw=true)
+
+## **2.6.4 Concept Four**
+![](https://github.com/C-Division-2020-2021-odd/Repo-05/blob/main/4.0.jpeg?raw=true)
