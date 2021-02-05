@@ -25,6 +25,7 @@
 1. Storing unit.
 
 ## **2.5 Establishing Means-Morphological chart**
+![](https://github.com/C-Division-2020-2021-odd/Repo-05/blob/main/Morph.png?raw=true)
 
 
 
