@@ -6,11 +6,7 @@
 # **Need Statement: Automatic toy launching  machine.**
 
 
-This machine is capable of launching a toy in a given direction by the user. This concept of the machine can be currently seen in many of SAMs(Surface to air missile) and also in air to surface missile. This principle or this individual machine can be also observed in the application of day to day toys such as ball launching machine used for training of dogs and also in self practice in games like cricket , football etc., where a ball launched is saved by a goalkeeper or tennis ball hit by a  batsman.
-Our project mainly focuses on launching a paper plane in required direction at given speed and at some altitude.
-
-## Problem Definition 1.0:
-Design a automatic launching toy which can launch hand made paper and card board planes.
+## plan and design a automatic launching machine which can launch planes made out of paper,fibre sheets or card board
 
 
 ## Details of our project is as follows :
@@ -29,7 +25,7 @@ Design a automatic launching toy which can launch hand made paper and card board
 |8|	Should the machine notify when plane is launched|	Yes the machine should notify when the plane is launched	|Function |
 |9|	Can we launch the used planes 	|Yes planes can be reused 	|Function|
 |10|	Is the machine user friendly|	Yes the machine is user friendly	|Function|
-
+|11|  | will the machine malfunction if over used| No    | objective |
 
 
  ## **1.3 Identify client's objective:**
@@ -44,7 +40,7 @@ Design a automatic launching toy which can launch hand made paper and card board
 |6|Machine should be safe to use|
 
 ## **Problem Definition 1.1:**
-_The main objective of the machine is to launch  the paper plane, followed by machine should be portable, should not malfunction on over usage, producing least noise and must be safe to use, this machine needs human intervention since it is devised to be semi-automatic._
+_Design a semi automatic paper plane launching toy ._
  ## **1.4 Identify constraints:**
 
 |Sl no.| Constraints |--|
