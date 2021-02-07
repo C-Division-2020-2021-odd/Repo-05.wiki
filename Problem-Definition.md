@@ -25,7 +25,7 @@
 |8|	Should the machine notify when plane is launched|	Yes the machine should notify when the plane is launched	|Function |
 |9|	Can we launch the used planes 	|Yes planes can be reused 	|Function|
 |10|	Is the machine user friendly|	Yes the machine is user friendly	|Function|
-|11|  | will the machine malfunction if over used| No    | objective |
+|11|  | will the machine malfunction if over used| No|    | objective |
 
 
  ## **1.3 Identify client's objective:**
