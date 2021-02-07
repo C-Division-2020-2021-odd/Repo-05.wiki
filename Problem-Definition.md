@@ -32,7 +32,7 @@
 |15|    will be the machine be stable when kept on a surface|yes| |function|
 |16|     can the machine be used when in hands| |yes| |function|
 |17|   will the machine hold planes | |yes planes will be stored on moving belt or a box| |function|
-|18|   
+|18|   how will the planes move to launcher  |automated or manually |function|
 
 
  ## **1.2 Identify client's objective:**
