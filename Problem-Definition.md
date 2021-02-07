@@ -30,7 +30,8 @@
 |13|  will machine launch the planes at given direction |yes|  |function|
 |14 |   will the planes launched clear a decent distance | yes| |function|
 |15|    will be the machine be stable when kept on a surface|yes| |function|
-16|     can the machine be used when in hands|yes| |function|
+|16|     can the machine be used when in hands| |yes| |function|
+|17|   will the machine hold planes | |yes planes will be stored on moving belt or a box| |function|
 
 
  ## **1.2 Identify client's objective:**
