@@ -24,15 +24,15 @@
 |7|	Weight of the machine	|Maximum 3 kgs	|Constraint|
 |8|	Should the machine notify when plane is launched|	Yes the machine should notify when the plane is launched	|Function |
 |9|	Can we launch the used planes 	|Yes planes can be reused 	|Function|
-|10|	.Is the machine user friendly|	Yes the machine is user friendly	|Function|
-|11|   will the machine malfunction if over used|                No|   | objective      |
-|12|   will machine launch the planes at given altitude| yes| |function|
-|13|  will machine launch the planes at given direction |yes|  |function|
-|14 |   will the planes launched clear a decent distance | yes| |function|
-|15|    will be the machine be stable when kept on a surface|yes| |function|
-|16|     can the machine be used when in hands| |yes| |function|
-|17|   will the machine hold planes | |yes planes will be stored on moving belt or a box| |function|
-|18|   how will the planes move to launcher  |automated or manually |function|
+|10|	.Is the machine user friendly 	|Yes the machine is user friendly|Function|
+|11|  will the machine malfunction if over used                |No|    |objective|
+|12|  will machine launch the planes at given altitude| yes| |function|
+|13|  will machine launch the planes at given direction |yes| |function|
+|14|  will the planes launched clear a decent distance|yes| |function|
+|15|  will be the machine be stable when kept on a surface|yes| |function|
+|16|  can the machine be used when in hands| |yes| |function|
+|17|  will the machine hold planes | |yes planes will be stored on moving belt or a box| |function|
+|18|  how will the planes move to launcher  |automated or manually |function|
 
 
  ## **1.2 Identify client's objective:**
